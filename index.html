@@ -1,0 +1,33 @@
+<html>
+    <head>
+       <link rel="stylesheet" href="index.css">
+    </head>
+    
+    <header>
+        <h1>JonMar Munchies</h1>
+        <h2>The best brugers, pizza and beer in town</h2>
+    </header>
+    
+    <body>
+        <div class="modal-overlay" id="modal-overlay">
+            <div class="modal-form" id="modal-form">
+                <h3>Enter Card Details</h3>
+                <form id="payment-form">
+                    <input type="text" placeholder="Enter your name" id="name-input" required>
+                    <input type="text" placeholder="Enter card number" id="card-input" required>
+                    <input type="text" placeholder="Enter CVV" id="cvv-input" required>
+                    <button type="submit" class="pay-btn">Pay</button>
+                </form>
+            </div>
+         </div> 
+        <div class="app-main-container"> 
+            <div class="menu-container" id="menu-container"></div>
+            <div class="your-order-container" id="your-order-container"></div>
+            <div id="thank-you-message" style="display:none;" >
+                <h3>Thank you! Your order is on its way</h3>
+            </div>
+        </div>
+	    <script src="index.js" type="module"></script>
+    </body>
+</html>
+
